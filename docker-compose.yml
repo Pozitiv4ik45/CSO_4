@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  tea-api:
+    image: pozitiv4ik44/my_app:latest
+    container_name: tea_container
+    ports:
+      - "8002:8080"
